@@ -28,6 +28,15 @@ const graph = buildGraph({
 console.log(topoOrder(graph)); // ['@x/b', '@x/a']
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js order --root path/to/your-monorepo
+```
+
 ## API Summary
 
 ### Functions
